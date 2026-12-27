@@ -3,74 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Electrical — Sistem Monitoring Smart Door Alarm and Lock jarak jauh dengan blynk. | Ramzy Darmawan</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Electrical — Smart Door Alarm and Lock | Ramzy Darmawan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body class="portofolio-page">
+    <div class="scroll-progress" id="scroll-progress"></div>
+
     <div id="preloader">
         <div class="loader">
-            <div class="circle"></div>
-            <div class="line"></div>
-            <p>Loading<span>.</span><span>.</span><span>.</span></p>
+            <div class="loader-brand">Ramzy<span>.</span></div>
+            <div class="loader-track"><div class="loader-bar"></div></div>
+            <p>Loading project</p>
         </div>
     </div>
 
-    <nav class="nav-active force-active">
-        <div class="logo">RAMZY DARMAWAN<span>.</span></div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#skills">Skills</a></li>
-            <li><a href="portofolio.html" class="active-link">Portfolio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <div class="search-container">
-            <input type="text" id="search-input" placeholder="Cari proyek, sertifikat...">
-            <button id="search-btn"><i class="fas fa-search"></i></button>
+    <nav class="site-nav nav-active force-active" id="site-nav">
+        <div class="site-nav-inner">
+            <a href="index.html" class="logo">Ramzy<span>.</span></a>
+
+            <div class="nav-pill-wrapper" id="nav-pill-wrapper">
+                <ul class="nav-links" id="nav-links">
+                    <span class="nav-pill-indicator" id="nav-pill-indicator" aria-hidden="true"></span>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#skills">Skills</a></li>
+                    <li><a href="portofolio.html" class="active-link">Portfolio</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" class="nav-search-trigger" id="search-open-btn" aria-label="Cari proyek atau sertifikat" title="Cari (Ctrl+K)">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="index.html#contact" class="nav-cta">Let's Talk</a>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
         </div>
     </nav>
 
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Pencarian situs">
+        <div class="search-modal">
+            <div class="search-modal-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Cari proyek, sertifikat, keahlian..." autocomplete="off">
+                <button type="button" class="search-modal-close" id="search-close-btn">ESC</button>
+            </div>
+            <div class="search-results" id="search-results-box">
+                <div class="search-hint">Ketik kata kunci seperti "robot", "IoT", "FLS2N", atau "CV"</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="side-scroll-nav" aria-label="Navigasi halaman">
+        <button type="button" class="side-scroll-btn" id="scroll-prev-btn" aria-label="Gulir ke atas" title="Ke atas">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <button type="button" class="side-scroll-btn" id="scroll-next-btn" aria-label="Gulir ke bawah" title="Ke bawah">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </div>
+
     <header class="project-hero">
         <div class="container">
-            <p class="breadcrumb"><a href="portofolio.html">Portfolio</a> / Electrical</p>
-            <h1>Electrical — Sistem Monitoring Smart Door Alarm and Lock </h1>
-            <div class="project-tags">
+            <p class="breadcrumb hero-anim" style="--d: 0.08s;"><a href="portofolio.html">Portfolio</a> / Electrical</p>
+            <h1 class="hero-anim" style="--d: 0.16s;">Electrical &mdash; Sistem Monitoring Smart Door Alarm and Lock</h1>
+            <div class="project-tags hero-anim" style="--d: 0.24s;">
                 <span><i class="fas fa-bolt"></i> Elektronika</span>
                 <span><i class="fas fa-flask"></i> Project</span>
-                <span><i class="fas fa-microchip"></i>Internet of Things</span>
+                <span><i class="fas fa-microchip"></i> Internet of Things</span>
             </div>
         </div>
     </header>
 
     <section class="project-body">
         <div class="container">
-            <img src="projectesp.jpg" alt="Praktikum Rangkaian Listrik dengan Electronic Trainer" class="project-cover">
+            <img src="projectesp.jpg" alt="Prototype Sistem Monitoring Smart Door Lock and Alarm" class="project-cover hero-anim" style="--d: 0.3s;">
 
             <div class="project-layout">
                 <div class="project-main">
                     <h2>Tentang Proyek</h2>
-                    <p>Proyek ini merupakan suatu sistem monitoring pintu pintar alarm dan kunci jarak jauh menggunakan blynk. Sistem ini bertujuan untuk meningkatkan keamanan rumah ketika kita lupa mengunci pintu dan bisa mengetahui kondisi pintu rumah (terbuka/tertutup). ketika pintu dalam kondisi tertutup/terkunci, lalu tiba-tiba kondisi pintu terbuka, maka alarm pintu akan bunyi dan akan memunculkan peringatan melalui notifikasi yang dikirim kepada smartphone pengguna. Proyek ini dibuat dengan mikrokontroller ESP32, sensor Efek hall unipolar sebagai pendeteksi kondisi pintu terbuka/tertutup saat kondisi sensor HIGH/LOW, dan buzzer sebagai sinyal alarm. 
+                    <p>Proyek ini merupakan suatu sistem monitoring pintu pintar alarm dan kunci jarak jauh menggunakan Blynk. Sistem ini bertujuan untuk meningkatkan keamanan rumah ketika kita lupa mengunci pintu dan bisa mengetahui kondisi pintu rumah (terbuka/tertutup). Ketika pintu dalam kondisi tertutup/terkunci lalu tiba-tiba terbuka, maka alarm pintu akan berbunyi dan memunculkan peringatan melalui notifikasi yang dikirim kepada smartphone pengguna. Proyek ini dibuat dengan mikrokontroler ESP32, sensor Efek Hall unipolar sebagai pendeteksi kondisi pintu terbuka/tertutup saat kondisi sensor HIGH/LOW, dan buzzer sebagai sinyal alarm.</p>
+
                     <h2>Proses Pengerjaan</h2>
                     <ul>
-                        <li>Mempelajari cara kerja sensor efek hall yang di integrasikan buzzer dan logika HIGH/LOW pada sensor dan buzzer.</li> 
-                        <li>Menghubungkan berbagai komponen melalui wiring ke pin digital ESP32</li>
-                        <li>Membuat desain dashborad pada aplikasi blynk dengan menambahkan widget saklar, dan display untuk status.</li>./li>
-                        <li>Menghubungkan ESP32 dengan blynk.</li>
-                         <li>Membuat Prototype.</li>
+                        <li>Mempelajari cara kerja sensor efek Hall yang diintegrasikan dengan buzzer dan logika HIGH/LOW pada sensor serta buzzer.</li>
+                        <li>Menghubungkan berbagai komponen melalui wiring ke pin digital ESP32.</li>
+                        <li>Membuat desain dashboard pada aplikasi Blynk dengan menambahkan widget saklar dan display untuk status pintu.</li>
+                        <li>Menghubungkan ESP32 dengan platform Blynk.</li>
+                        <li>Membuat dan menguji prototype secara menyeluruh.</li>
                     </ul>
 
-                    <h2>Hasil & Pembelajaran</h2>
-                    <p>Proyek ini sangat berguna untuk meningkatkan keamanan rumah yang bisa di kontrol jarak jauh, dengan memanfaatkan sensor efek hall yang bisa berinteraksi dengan kutub magnet itu sendiri dan blynk sebagai platform.</p>
+                    <h2>Hasil &amp; Pembelajaran</h2>
+                    <p>Proyek ini sangat berguna untuk meningkatkan keamanan rumah yang bisa dikontrol jarak jauh, dengan memanfaatkan sensor efek Hall yang berinteraksi dengan kutub magnet serta Blynk sebagai platform monitoring.</p>
 
                     <a href="portofolio.html" class="project-back-btn"><i class="fas fa-arrow-left"></i> Kembali ke Portfolio</a>
                 </div>
 
                 <aside class="project-sidebar">
                     <h4>Detail Proyek</h4>
-                    <div class="project-meta-item"><span>Kategori</span><span>Elektronika dasar</span></div>
-                    <div class="project-meta-item"><span>Alat</span><span>Smart Door Alarm and Lock jarak jauh dengan blynkr</span></div>
+                    <div class="project-meta-item"><span>Kategori</span><span>Elektronika Dasar</span></div>
+                    <div class="project-meta-item"><span>Alat</span><span>Smart Door Alarm &amp; Lock (Blynk)</span></div>
                     <div class="project-meta-item"><span>Jenis</span><span>Project</span></div>
                     <div class="project-meta-item"><span>Status</span><span>Selesai</span></div>
 
@@ -88,7 +128,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="index.html" class="logo">RAMZY DARMAWAN<span>.</span></a>
+                    <a href="index.html" class="logo">Ramzy Darmawan<span>.</span></a>
                     <p>Mahasiswa Teknik Listrik Industri, Universitas Diponegoro.</p>
                 </div>
                 <div class="footer-col">
@@ -112,7 +152,8 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                &copy; 2026 Ramzy Darmawan.
+                <div>&copy; 2026 <span>Ramzy Darmawan</span>. All rights reserved.</div>
+                <div>Teknik Listrik Industri &bull; Universitas Diponegoro</div>
             </div>
         </div>
     </footer>

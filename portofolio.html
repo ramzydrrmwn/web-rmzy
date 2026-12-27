@@ -4,38 +4,83 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Proyek | Ramzy Darmawan</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body class="portofolio-page">
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Preloader -->
     <div id="preloader">
         <div class="loader">
-            <div class="circle"></div>
-            <div class="line"></div>
-            <p>Loading<span>.</span><span>.</span><span>.</span></p>
+            <div class="loader-brand">Ramzy<span>.</span></div>
+            <div class="loader-track"><div class="loader-bar"></div></div>
+            <p>Loading portfolio</p>
         </div>
     </div>
 
-    <nav class="nav-active force-active">
-        <div class="logo">RAMZY D<span>.</span></div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#skills">Skills</a></li>
-            <li><a href="portofolio.html" class="active-link">Portfolio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <div class="search-container">
-            <input type="text" id="search-input" placeholder="Cari proyek, sertifikat...">
-            <button id="search-btn"><i class="fas fa-search"></i></button>
+    <!-- Pill Navigation -->
+    <nav class="site-nav nav-active force-active" id="site-nav">
+        <div class="site-nav-inner">
+            <a href="index.html" class="logo">Ramzy<span>.</span></a>
+
+            <div class="nav-pill-wrapper" id="nav-pill-wrapper">
+                <ul class="nav-links" id="nav-links">
+                    <span class="nav-pill-indicator" id="nav-pill-indicator" aria-hidden="true"></span>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#skills">Skills</a></li>
+                    <li><a href="portofolio.html" class="active-link">Portfolio</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" class="nav-search-trigger" id="search-open-btn" aria-label="Cari proyek atau sertifikat" title="Cari (Ctrl+K)">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="index.html#contact" class="nav-cta">Let's Talk</a>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
         </div>
     </nav>
 
+    <!-- Search Overlay Modal -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Pencarian situs">
+        <div class="search-modal">
+            <div class="search-modal-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Cari proyek, sertifikat, keahlian..." autocomplete="off">
+                <button type="button" class="search-modal-close" id="search-close-btn">ESC</button>
+            </div>
+            <div class="search-results" id="search-results-box">
+                <div class="search-hint">Ketik kata kunci seperti "robot", "IoT", "FLS2N", atau "CV"</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Side Scroll Buttons -->
+    <div class="side-scroll-nav" aria-label="Navigasi halaman">
+        <button type="button" class="side-scroll-btn" id="scroll-prev-btn" aria-label="Gulir ke atas" title="Ke atas">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <button type="button" class="side-scroll-btn" id="scroll-next-btn" aria-label="Gulir ke bawah" title="Ke bawah">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </div>
+
     <header class="portofolio-header">
+        <div class="hero-glow-orb hero-glow-1"></div>
         <div class="container">
-            <h1>Proyek & Riset</h1>
-            <p>Kumpulan karya di bidang Teknik Listrik Industri dan Energi Terbarukan.</p>
+            <span class="section-eyebrow hero-anim" style="--d: 0.08s;"><i class="fas fa-diagram-project"></i> Portofolio</span>
+            <h1 class="hero-anim" style="--d: 0.16s;">Proyek &amp; <span>Riset</span></h1>
+            <p class="hero-anim" style="--d: 0.24s;">Kumpulan karya di bidang Teknik Listrik Industri, 3D CAD Robotika, dan Energi Terbarukan.</p>
         </div>
     </header>
 
@@ -53,13 +98,13 @@
                     <div class="card-info">
                         <h3>3D Design</h3>
                         <p>Perancangan dan assembly part robot humanoid menggunakan software CAD 3D.</p>
-                        <a href="proyek-3d-design.html" class="read-more">Detail Proyek &rarr;</a>
+                        <a href="proyek-3d-design.html" class="read-more">Detail Proyek <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
 
                 <div class="portofolio-card">
                     <div class="card-image">
-                        <img src="projectesp.jpg" alt="Praktikum Rangkaian Listrik">
+                        <img src="projectesp.jpg" alt="Sistem Monitoring Smart Door Lock and Alarm">
                         <div class="card-overlay">
                             <span>Electrical</span>
                         </div>
@@ -67,7 +112,7 @@
                     <div class="card-info">
                         <h3>Electrical</h3>
                         <p>Sistem Monitoring Smart Door Lock and Alarm Jarak Jauh dengan Blynk.</p>
-                        <a href="proyek-electrical.html" class="read-more">Detail Proyek &rarr;</a>
+                        <a href="proyek-electrical.html" class="read-more">Detail Proyek <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
 
@@ -81,7 +126,7 @@
                     <div class="card-info">
                         <h3>Graphic Design</h3>
                         <p>Desain poster kampanye kesehatan "Hidup Sehat Tanpa Asap" untuk Hari Tanpa Tembakau Sedunia.</p>
-                        <a href="proyek-graphic-design.html" class="read-more">Detail Proyek &rarr;</a>
+                        <a href="proyek-graphic-design.html" class="read-more">Detail Proyek <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
 
@@ -93,7 +138,8 @@
         <div class="container">
             <div class="cv-box">
                 <div class="cv-content">
-                    <h2>Curriculum Vitae</h2>
+                    <span class="section-eyebrow"><i class="fas fa-file-alt"></i> Resume</span>
+                    <h2>Curriculum <span>Vitae</span></h2>
                     <p>Lihat langsung atau unduh resume lengkap saya untuk melihat riwayat pendidikan, pengalaman, dan skill saya secara mendalam.</p>
 
                     <div class="cv-actions">
@@ -124,7 +170,8 @@
     <section class="gallery-download" id="sertifikat">
         <div class="container">
             <div class="gallery-title">
-                <h2>Dokumentasi & Sertifikat</h2>
+                <span class="section-eyebrow"><i class="fas fa-award"></i> Pencapaian</span>
+                <h2>Dokumentasi &amp; <span>Sertifikat</span></h2>
                 <p>Klik "Lihat" untuk pratinjau langsung tanpa mengunduh, atau "Unduh" untuk menyimpan filenya.</p>
             </div>
 
@@ -328,7 +375,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="index.html" class="logo">RAMZY DARMAWAN<span>.</span></a>
+                    <a href="index.html" class="logo">Ramzy Darmawan<span>.</span></a>
                     <p>Mahasiswa Teknik Listrik Industri, Universitas Diponegoro.</p>
                 </div>
                 <div class="footer-col">
@@ -352,7 +399,8 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                &copy; 2026 Ramzy Darmawan.
+                <div>&copy; 2026 <span>Ramzy Darmawan</span>. All rights reserved.</div>
+                <div>Teknik Listrik Industri &bull; Universitas Diponegoro</div>
             </div>
         </div>
     </footer>

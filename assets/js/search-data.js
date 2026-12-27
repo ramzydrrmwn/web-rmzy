@@ -51,11 +51,11 @@ const SITE_SEARCH_INDEX = [
         keywords: ["3d design", "cad", "robot", "humanoid", "solidworks", "assembly", "desain"]
     },
     {
-        title: "Electrical Circuits — Praktikum Rangkaian Listrik",
-        desc: "Praktikum pengukuran dan analisis rangkaian elektronika dasar",
+        title: "Electrical — Smart Door Alarm & Lock",
+        desc: "Sistem monitoring pintu pintar dan alarm jarak jauh berbasis ESP32 & Blynk",
         url: "proyek-electrical.html",
         category: "Proyek",
-        keywords: ["electrical", "listrik", "rangkaian", "circuit", "praktikum", "elektronika", "trainer"]
+        keywords: ["electrical", "listrik", "rangkaian", "esp32", "blynk", "iot", "smart door", "alarm"]
     },
     {
         title: "Graphic Design — Poster Hidup Sehat Tanpa Asap",
